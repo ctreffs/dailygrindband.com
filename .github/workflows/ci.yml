@@ -24,7 +24,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
       - name: Setup env
-        uses: ruby/setup-ruby@v1.345.0
+        uses: ruby/setup-ruby@v1.346.0
         with:
           bundler-cache: true
       - name: Bundle install
@@ -63,7 +63,7 @@ jobs:
             scripts/check_external_links.rb
           sparse-checkout-cone-mode: false
       - name: Setup env
-        uses: ruby/setup-ruby@v1.345.0
+        uses: ruby/setup-ruby@v1.346.0
         with:
           bundler-cache: true
       - name: Bundle install
